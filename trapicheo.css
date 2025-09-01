@@ -1,0 +1,132 @@
+body {
+    font-family: "Fjalla One", sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1A1A1A;
+    background-color: black;
+}
+
+
+
+/* encabezado */
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid white;
+    background-color: black;
+    background-image: url('khea4-2.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+
+}
+
+header h1{
+    color: white;
+    font-family: "New Rocker", cursive;
+    font-size: 80px;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 5px black;
+}
+
+header p{
+    color: white;
+    font-size: 20px;
+}
+
+
+
+/* principal */
+main {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+main picture {
+    display: block;
+    margin: auto;
+    text-align: center;
+}
+
+main picture img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #111;
+    border-radius: 5px;
+}
+
+main .album {
+    margin: 20px 0;
+}
+
+main p{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+
+/* presentacion del album */
+.album-presentacion {
+    color: white;
+    font-size: 20px;
+    padding: 20px;
+    text-align: center;
+    margin: 0 auto 20px;
+    border: 2px solid #111;
+    max-width: 400px;
+}
+
+.album-presentacion th,
+.album-presentacion td {
+    margin-bottom: 5px;
+}
+
+
+
+/* tabla de canciones */
+.album-canciones {
+    width: 100%;
+    background-color: #1A1A1A;
+    margin: 10px 0;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.album-canciones th,
+.album-canciones td {
+    padding: 10px;
+    border: 2px solid #111;
+}
+
+.album-canciones tr:nth-child(even) {
+    background-color: #2A2A2A;
+}
+
+.album-canciones th {
+    font-size: 18px;
+    background-color: #111;
+}
+
+.album-canciones tr:hover {
+    background-color: #444;
+}
+
+
+
+/* pie de pagina */
+footer {
+    background-color: black;
+    color: transparent;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid white;
+    width: 100%;
+}
+footer p {
+    margin: 5px 0;
+    color: white;
+    font-size: 14px;
+}
